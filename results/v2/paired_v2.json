@@ -1,0 +1,507 @@
+{
+ "power_map": {
+  "keys": 100,
+  "tests": {
+   "NLv Stage 3": {
+    "with_x7_mean": 101.9,
+    "without_x7_mean": 101.76,
+    "mean_diff": 0.14,
+    "ci95": [
+     -0.04,
+     0.32
+    ],
+    "wilcoxon_p": 0.24727797492097026,
+    "margin": 1.0,
+    "equivalent_within_margin": true
+   },
+   "NLv final": {
+    "with_x7_mean": 101.9,
+    "without_x7_mean": 101.76,
+    "mean_diff": 0.14,
+    "ci95": [
+     -0.04,
+     0.32
+    ],
+    "wilcoxon_p": 0.24727797492097026,
+    "margin": 1.0,
+    "equivalent_within_margin": true
+   },
+   "avg coord NL": {
+    "with_x7_mean": 109.9525,
+    "without_x7_mean": 110.0325,
+    "mean_diff": -0.08,
+    "ci95": [
+     -0.185,
+     0.0225
+    ],
+    "wilcoxon_p": 0.17304441720239072,
+    "margin": 0.25,
+    "equivalent_within_margin": true
+   },
+   "min coord NL": {
+    "with_x7_mean": 109.36,
+    "without_x7_mean": 109.48,
+    "mean_diff": -0.12,
+    "ci95": [
+     -0.38,
+     0.16
+    ],
+    "wilcoxon_p": 0.4089576486392712,
+    "margin": 1.0,
+    "equivalent_within_margin": true
+   },
+   "BU": {
+    "with_x7_mean": 19.24,
+    "without_x7_mean": 19.08,
+    "mean_diff": 0.16,
+    "ci95": [
+     -0.38,
+     0.7
+    ],
+    "wilcoxon_p": 0.7278478023009944,
+    "margin": null
+   },
+   "DU": {
+    "with_x7_mean": 8.0,
+    "without_x7_mean": 8.0,
+    "mean_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "wilcoxon_p": 1.0,
+    "margin": null
+   }
+  },
+  "S0_degree_with_x7": [
+   7
+  ],
+  "S0_nlv_with_x7_mean": 92.1,
+  "S0_nlv_without_x7_mean": 92.78
+ },
+ "ablation": {
+  "keys": 100,
+  "variants": [
+   "12D homogeneous logistic",
+   "1D logistic map",
+   "4D heterogeneous",
+   "8D heterogeneous",
+   "12D heterogeneous (paper)",
+   "SHAKE-256 only (no chaos)"
+  ],
+  "means": {
+   "12D homogeneous logistic": {
+    "NLv Stage 3": 101.68,
+    "NLv final": 101.72,
+    "avg coord NL": 110.0225,
+    "min coord NL": 109.46,
+    "BU": 18.92,
+    "DU": 8.0,
+    "seconds_stage3": 111.7465128684044
+   },
+   "1D logistic map": {
+    "NLv Stage 3": 101.78,
+    "NLv final": 101.78,
+    "avg coord NL": 110.0425,
+    "min coord NL": 109.6,
+    "BU": 19.46,
+    "DU": 8.0,
+    "seconds_stage3": 110.8324537062645
+   },
+   "4D heterogeneous": {
+    "NLv Stage 3": 101.76,
+    "NLv final": 101.76,
+    "avg coord NL": 110.0325,
+    "min coord NL": 109.44,
+    "BU": 19.0,
+    "DU": 8.0,
+    "seconds_stage3": 113.31734442710876
+   },
+   "8D heterogeneous": {
+    "NLv Stage 3": 101.82,
+    "NLv final": 101.82,
+    "avg coord NL": 110.0225,
+    "min coord NL": 109.48,
+    "BU": 19.1,
+    "DU": 8.0,
+    "seconds_stage3": 114.67020963668823
+   },
+   "12D heterogeneous (paper)": {
+    "NLv Stage 3": 101.8,
+    "NLv final": 101.82,
+    "avg coord NL": 110.0175,
+    "min coord NL": 109.48,
+    "BU": 18.82,
+    "DU": 8.0,
+    "seconds_stage3": 113.87703455209731
+   },
+   "SHAKE-256 only (no chaos)": {
+    "NLv Stage 3": 101.76,
+    "NLv final": 101.76,
+    "avg coord NL": 110.0125,
+    "min coord NL": 109.46,
+    "BU": 19.16,
+    "DU": 8.0,
+    "seconds_stage3": 110.96224095344543
+   }
+  },
+  "tests": {
+   "NLv Stage 3": {
+    "friedman_p": 0.8756294920522608,
+    "margin": 1.0,
+    "proposed_vs": [
+     {
+      "other": "12D homogeneous logistic",
+      "mean_diff": 0.12,
+      "ci95": [
+       -0.06,
+       0.32
+      ],
+      "wilcoxon_p": 0.4003693618210791,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "1D logistic map",
+      "mean_diff": 0.02,
+      "ci95": [
+       -0.18,
+       0.22
+      ],
+      "wilcoxon_p": 0.872755893316042,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "4D heterogeneous",
+      "mean_diff": 0.04,
+      "ci95": [
+       -0.16,
+       0.24
+      ],
+      "wilcoxon_p": 0.8543146294662132,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "8D heterogeneous",
+      "mean_diff": -0.02,
+      "ci95": [
+       -0.18,
+       0.14
+      ],
+      "wilcoxon_p": 0.8644192337012926,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "SHAKE-256 only (no chaos)",
+      "mean_diff": 0.04,
+      "ci95": [
+       -0.16,
+       0.24
+      ],
+      "wilcoxon_p": 0.7468314042785061,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     }
+    ]
+   },
+   "NLv final": {
+    "friedman_p": 0.9007347931813836,
+    "margin": 1.0,
+    "proposed_vs": [
+     {
+      "other": "12D homogeneous logistic",
+      "mean_diff": 0.1,
+      "ci95": [
+       -0.06,
+       0.26049999999999274
+      ],
+      "wilcoxon_p": 0.40098640348459813,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "1D logistic map",
+      "mean_diff": 0.04,
+      "ci95": [
+       -0.14,
+       0.22
+      ],
+      "wilcoxon_p": 0.7468314042785061,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "4D heterogeneous",
+      "mean_diff": 0.06,
+      "ci95": [
+       -0.12,
+       0.24
+      ],
+      "wilcoxon_p": 0.72652840729134,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "8D heterogeneous",
+      "mean_diff": 0.0,
+      "ci95": [
+       -0.16,
+       0.16
+      ],
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "SHAKE-256 only (no chaos)",
+      "mean_diff": 0.06,
+      "ci95": [
+       -0.12,
+       0.24
+      ],
+      "wilcoxon_p": 0.6255195311056521,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     }
+    ]
+   },
+   "avg coord NL": {
+    "friedman_p": 0.8445924725573726,
+    "margin": 0.25,
+    "proposed_vs": [
+     {
+      "other": "12D homogeneous logistic",
+      "mean_diff": -0.005,
+      "ci95": [
+       -0.105,
+       0.0975
+      ],
+      "wilcoxon_p": 0.6350556407742455,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "1D logistic map",
+      "mean_diff": -0.025,
+      "ci95": [
+       -0.1175,
+       0.075
+      ],
+      "wilcoxon_p": 0.24135430784921819,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "4D heterogeneous",
+      "mean_diff": -0.015,
+      "ci95": [
+       -0.1175,
+       0.0875
+      ],
+      "wilcoxon_p": 0.9433152135016126,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "8D heterogeneous",
+      "mean_diff": -0.005,
+      "ci95": [
+       -0.09,
+       0.0775
+      ],
+      "wilcoxon_p": 0.9598079113552306,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "SHAKE-256 only (no chaos)",
+      "mean_diff": 0.005,
+      "ci95": [
+       -0.0875,
+       0.095
+      ],
+      "wilcoxon_p": 0.8324468125706914,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     }
+    ]
+   },
+   "min coord NL": {
+    "friedman_p": 0.8265523204061151,
+    "margin": 1.0,
+    "proposed_vs": [
+     {
+      "other": "12D homogeneous logistic",
+      "mean_diff": 0.02,
+      "ci95": [
+       -0.22,
+       0.28
+      ],
+      "wilcoxon_p": 0.8867432604691344,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "1D logistic map",
+      "mean_diff": -0.12,
+      "ci95": [
+       -0.36,
+       0.12
+      ],
+      "wilcoxon_p": 0.38279272957948907,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "4D heterogeneous",
+      "mean_diff": 0.04,
+      "ci95": [
+       -0.22,
+       0.3
+      ],
+      "wilcoxon_p": 0.7831294676936846,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "8D heterogeneous",
+      "mean_diff": 0.0,
+      "ci95": [
+       -0.24,
+       0.24
+      ],
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     },
+     {
+      "other": "SHAKE-256 only (no chaos)",
+      "mean_diff": 0.02,
+      "ci95": [
+       -0.22,
+       0.26
+      ],
+      "wilcoxon_p": 0.8835277469643723,
+      "holm_p": 1.0,
+      "equivalent_within_margin": true
+     }
+    ]
+   },
+   "BU": {
+    "friedman_p": 0.01793130192185973,
+    "margin": null,
+    "proposed_vs": [
+     {
+      "other": "12D homogeneous logistic",
+      "mean_diff": -0.1,
+      "ci95": [
+       -0.56,
+       0.34
+      ],
+      "wilcoxon_p": 0.8608045417595823,
+      "holm_p": 0.9489743865038376
+     },
+     {
+      "other": "1D logistic map",
+      "mean_diff": -0.64,
+      "ci95": [
+       -1.06,
+       -0.2
+      ],
+      "wilcoxon_p": 0.005622114480048655,
+      "holm_p": 0.028110572400243273
+     },
+     {
+      "other": "4D heterogeneous",
+      "mean_diff": -0.18,
+      "ci95": [
+       -0.62,
+       0.26
+      ],
+      "wilcoxon_p": 0.4744871932519188,
+      "holm_p": 0.9489743865038376
+     },
+     {
+      "other": "8D heterogeneous",
+      "mean_diff": -0.28,
+      "ci95": [
+       -0.7,
+       0.14
+      ],
+      "wilcoxon_p": 0.22273670969216108,
+      "holm_p": 0.6682101290764833
+     },
+     {
+      "other": "SHAKE-256 only (no chaos)",
+      "mean_diff": -0.34,
+      "ci95": [
+       -0.7,
+       0.06
+      ],
+      "wilcoxon_p": 0.07833351599449931,
+      "holm_p": 0.31333406397799723
+     }
+    ]
+   },
+   "DU": {
+    "friedman_p": 1.0,
+    "margin": null,
+    "proposed_vs": [
+     {
+      "other": "12D homogeneous logistic",
+      "mean_diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+     },
+     {
+      "other": "1D logistic map",
+      "mean_diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+     },
+     {
+      "other": "4D heterogeneous",
+      "mean_diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+     },
+     {
+      "other": "8D heterogeneous",
+      "mean_diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+     },
+     {
+      "other": "SHAKE-256 only (no chaos)",
+      "mean_diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+     }
+    ]
+   }
+  }
+ }
+}

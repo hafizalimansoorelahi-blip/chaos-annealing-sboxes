@@ -1,0 +1,9 @@
+# Versions used for the article (Python 3.12.13, Windows 11, x86-64).
+# The generator (sbox12d/gen.py, sbox12d/pmath.py) needs only numpy and numba;
+# experiments/portability/orbit_ref.py needs no package at all.
+numpy==2.5.4
+numba==0.68.1
+scipy==1.18.1
+matplotlib==3.11.2
+scikit-image==0.26.0
+pillow==13.0.0

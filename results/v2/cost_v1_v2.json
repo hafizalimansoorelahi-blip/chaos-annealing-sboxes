@@ -1,0 +1,14 @@
+{
+ "cpu": 13,
+ "proposals": 200000,
+ "v1 (library functions)": {
+  "seconds": 5.4757922000135295,
+  "microseconds_per_proposal": 27.378961000067648,
+  "lattice_step_python_loop_us": 1.1323850002372637
+ },
+ "v2 (portable)": {
+  "seconds": 5.395524099993054,
+  "microseconds_per_proposal": 26.97762049996527,
+  "lattice_step_python_loop_us": 1.0727769997902215
+ }
+}

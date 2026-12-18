@@ -1,0 +1,156 @@
+{
+ "Frequency": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 0.99,
+  "proportion_mean": 0.99,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.27570893677222197,
+  "uniformity_p_median": 0.27570893677222197,
+  "subtests_below_uniformity": 0
+ },
+ "BlockFrequency": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 0.99,
+  "proportion_mean": 0.99,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.9558347256002608,
+  "uniformity_p_median": 0.9558347256002608,
+  "subtests_below_uniformity": 0
+ },
+ "CumulativeSums": {
+  "sequences": 100,
+  "subtests": 2,
+  "proportion_min": 0.99,
+  "proportion_mean": 0.995,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.0191875979830061,
+  "uniformity_p_median": 0.02718056872499541,
+  "subtests_below_uniformity": 0
+ },
+ "Runs": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 0.99,
+  "proportion_mean": 0.99,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.5955485072842059,
+  "uniformity_p_median": 0.5955485072842059,
+  "subtests_below_uniformity": 0
+ },
+ "LongestRun": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 1.0,
+  "proportion_mean": 1.0,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.7791877161648364,
+  "uniformity_p_median": 0.7791877161648364,
+  "subtests_below_uniformity": 0
+ },
+ "Rank": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 0.99,
+  "proportion_mean": 0.99,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.028817173261258554,
+  "uniformity_p_median": 0.028817173261258554,
+  "subtests_below_uniformity": 0
+ },
+ "FFT": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 0.99,
+  "proportion_mean": 0.99,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.09093597657980504,
+  "uniformity_p_median": 0.09093597657980504,
+  "subtests_below_uniformity": 0
+ },
+ "NonOverlappingTemplate": {
+  "sequences": 100,
+  "subtests": 148,
+  "proportion_min": 0.96,
+  "proportion_mean": 0.9894594594594595,
+  "subtests_below_proportion": 6,
+  "uniformity_p_min": 0.00047444911427182274,
+  "uniformity_p_median": 0.5646619298686563,
+  "subtests_below_uniformity": 0
+ },
+ "OverlappingTemplate": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 1.0,
+  "proportion_mean": 1.0,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.9642949726850891,
+  "uniformity_p_median": 0.9642949726850891,
+  "subtests_below_uniformity": 0
+ },
+ "Universal": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 1.0,
+  "proportion_mean": 1.0,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.10252568021404768,
+  "uniformity_p_median": 0.10252568021404768,
+  "subtests_below_uniformity": 0
+ },
+ "ApproximateEntropy": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 0.99,
+  "proportion_mean": 0.99,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.5749034238644555,
+  "uniformity_p_median": 0.5749034238644555,
+  "subtests_below_uniformity": 0
+ },
+ "RandomExcursions": {
+  "sequences": 59,
+  "subtests": 8,
+  "proportion_min": 0.9661016949152542,
+  "proportion_mean": 0.9915254237288136,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.17690385615917487,
+  "uniformity_p_median": 0.3948313526680539,
+  "subtests_below_uniformity": 0
+ },
+ "RandomExcursionsVariant": {
+  "sequences": 59,
+  "subtests": 18,
+  "proportion_min": 0.9830508474576272,
+  "proportion_mean": 0.9943502824858759,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.03781764223650208,
+  "uniformity_p_median": 0.3948313526680539,
+  "subtests_below_uniformity": 0
+ },
+ "Serial": {
+  "sequences": 100,
+  "subtests": 2,
+  "proportion_min": 0.98,
+  "proportion_mean": 0.99,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.5141236202310755,
+  "uniformity_p_median": 0.7392092964580823,
+  "subtests_below_uniformity": 0
+ },
+ "LinearComplexity": {
+  "sequences": 100,
+  "subtests": 1,
+  "proportion_min": 1.0,
+  "proportion_mean": 1.0,
+  "subtests_below_proportion": 0,
+  "uniformity_p_min": 0.554420435872857,
+  "uniformity_p_median": 0.554420435872857,
+  "subtests_below_uniformity": 0
+ },
+ "_acceptance": {
+  "min_proportion": 0.9601503768868014,
+  "min_uniformity_p": 0.0001
+ }
+}

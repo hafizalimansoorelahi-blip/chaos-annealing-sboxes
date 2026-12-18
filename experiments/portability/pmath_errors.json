@@ -1,0 +1,11 @@
+{
+ "n_sin": 200008,
+ "max_ulp_sin": 1.538240658031211,
+ "n_cheb": 200000,
+ "max_abs_cheb_2^-53": 1.6909946037685533,
+ "n_exp": 191175,
+ "max_ulp_exp": 1.0924664934785624,
+ "sin_text": "Against a 50-digit reference, the largest error over 200 008 random arguments in [0, 2) and the reduction boundaries is 1.54 ulp; sin(\u03c0k) = 0 is returned exactly for integer k.",
+ "cheb_text": "Its largest absolute error against the exact polynomial value over 200 000 random arguments is 1.69 \u00d7 2^\u221253^ (the relative error is larger only where the value itself is close to 0).",
+ "exp_text": "Against a 50-digit reference, the largest error over 191 175 arguments in [\u2212745, 0] with a normal result is 1.09 ulp."
+}

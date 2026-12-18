@@ -1,0 +1,18 @@
+{
+ "n_random_keys": 1000000,
+ "distinct_P": 1000000,
+ "distinct_final_state": 1000000,
+ "related": {
+  "base_keys": 64,
+  "flips_per_key": 512,
+  "pairs": 32768,
+  "same_P": 0,
+  "same_final_state": 0,
+  "P_positions_equal_mean": 0.98895263671875,
+  "P_positions_equal_max": 8,
+  "expected_equal_for_random_permutations": 1.0,
+  "min_state_distance_over_orbit": 0.0993880063425221,
+  "orbit_pairs_checked": 4096
+ },
+ "seconds": 167
+}

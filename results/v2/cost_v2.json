@@ -1,0 +1,211 @@
+{
+ "timing": {
+  "machine": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "python": "3.12.13",
+  "keys": 5,
+  "seconds_mean": {
+   "orbit and ranking": 0.0008315599989145994,
+   "Stage 3 (1e6 swaps)": 67.63589980000397,
+   "Stage 4a (1e6 swaps)": 54.8579843399988,
+   "output basis and constant": 0.0027510599989909678
+  },
+  "seconds_min": {
+   "orbit and ranking": 0.0006969000096432865,
+   "Stage 3 (1e6 swaps)": 30.431341599993175,
+   "Stage 4a (1e6 swaps)": 27.890629000001354,
+   "output basis and constant": 0.0016745000029914081
+  },
+  "seconds_max": {
+   "orbit and ranking": 0.0009492999815847725,
+   "Stage 3 (1e6 swaps)": 78.56470479999552,
+   "Stage 4a (1e6 swaps)": 63.67125670000678,
+   "output basis and constant": 0.003342299984069541
+  },
+  "total_mean": 122.49746676000068,
+  "per_swap_microseconds": 61.24694207000138,
+  "annealing_state_bytes": {
+   "Walsh matrix (int32, 256x256)": 262144,
+   "DDT (int64, 256x256)": 524288,
+   "sign table (int32, 256x256)": 262144,
+   "S-box, best S-box, counters": 12288
+  },
+  "annealing_state_total_kib": 1036.0,
+  "peak_working_set_mib_process": 0.0
+ },
+ "budget": {
+  "keys": 40,
+  "note": "epoch = B/200 so that every budget runs the same temperature schedule",
+  "62500": {
+   "stage3_nlv_mean": 101.4,
+   "stage3_nlv_hist": {
+    "100": 12,
+    "102": 28
+   },
+   "stage3_du_hist": {
+    "8": 40
+   },
+   "final_nlv_mean": 101.4,
+   "final_du_hist": {
+    "8": 40
+   },
+   "final_avg_mean": 109.675,
+   "final_min_coord_mean": 108.95
+  },
+  "125000": {
+   "stage3_nlv_mean": 101.8,
+   "stage3_nlv_hist": {
+    "100": 4,
+    "102": 36
+   },
+   "stage3_du_hist": {
+    "8": 40
+   },
+   "final_nlv_mean": 101.8,
+   "final_du_hist": {
+    "8": 40
+   },
+   "final_avg_mean": 109.7625,
+   "final_min_coord_mean": 108.95
+  },
+  "250000": {
+   "stage3_nlv_mean": 101.6,
+   "stage3_nlv_hist": {
+    "100": 8,
+    "102": 32
+   },
+   "stage3_du_hist": {
+    "8": 40
+   },
+   "final_nlv_mean": 101.6,
+   "final_du_hist": {
+    "8": 40
+   },
+   "final_avg_mean": 109.93125,
+   "final_min_coord_mean": 109.2
+  },
+  "500000": {
+   "stage3_nlv_mean": 101.6,
+   "stage3_nlv_hist": {
+    "100": 8,
+    "102": 32
+   },
+   "stage3_du_hist": {
+    "8": 40
+   },
+   "final_nlv_mean": 101.6,
+   "final_du_hist": {
+    "8": 40
+   },
+   "final_avg_mean": 110.0875,
+   "final_min_coord_mean": 109.55
+  },
+  "1000000": {
+   "stage3_nlv_mean": 101.65,
+   "stage3_nlv_hist": {
+    "100": 7,
+    "102": 33
+   },
+   "stage3_du_hist": {
+    "8": 40
+   },
+   "final_nlv_mean": 101.65,
+   "final_du_hist": {
+    "8": 40
+   },
+   "final_avg_mean": 110.125,
+   "final_min_coord_mean": 109.65
+  },
+  "2000000": {
+   "stage3_nlv_mean": 102.0,
+   "stage3_nlv_hist": {
+    "100": 1,
+    "102": 38,
+    "104": 1
+   },
+   "stage3_du_hist": {
+    "8": 40
+   },
+   "final_nlv_mean": 102.0,
+   "final_du_hist": {
+    "8": 40
+   },
+   "final_avg_mean": 110.075,
+   "final_min_coord_mean": 109.6
+  }
+ },
+ "timing_pinned": {
+  "machine": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "python": "3.12.13",
+  "keys": 5,
+  "by_cpu": {
+   "performance core (logical processor 10)": {
+    "efficiency_class": 1,
+    "seconds_mean": {
+     "orbit and ranking": 0.0006904000008944422,
+     "Stage 3 (1e6 swaps)": 27.126562160003232,
+     "Stage 4a (1e6 swaps)": 21.607582999998705,
+     "output basis and constant": 0.0017537000006996096
+    },
+    "seconds_min": {
+     "orbit and ranking": 0.000668799999402836,
+     "Stage 3 (1e6 swaps)": 27.057702700025402,
+     "Stage 4a (1e6 swaps)": 20.266634200001135,
+     "output basis and constant": 0.0016842999903019518
+    },
+    "seconds_max": {
+     "orbit and ranking": 0.0007160000095609576,
+     "Stage 3 (1e6 swaps)": 27.203074299992295,
+     "Stage 4a (1e6 swaps)": 25.22649219998857,
+     "output basis and constant": 0.0018198999750893563
+    },
+    "total_per_key": [
+     48.734070700011216,
+     47.365656400012085,
+     47.77183700000751,
+     47.524801799998386,
+     52.28658039998845
+    ],
+    "total_mean": 48.73658926000353,
+    "per_swap_microseconds": 24.36707258000097
+   },
+   "efficiency core (logical processor 4)": {
+    "efficiency_class": 0,
+    "seconds_mean": {
+     "orbit and ranking": 0.0008016199921257794,
+     "Stage 3 (1e6 swaps)": 99.5046896600048,
+     "Stage 4a (1e6 swaps)": 79.80746245999471,
+     "output basis and constant": 0.0034849600109737367
+    },
+    "seconds_min": {
+     "orbit and ranking": 0.0007652000058442354,
+     "Stage 3 (1e6 swaps)": 96.90819529999862,
+     "Stage 4a (1e6 swaps)": 75.63283019998926,
+     "output basis and constant": 0.002633000025525689
+    },
+    "seconds_max": {
+     "orbit and ranking": 0.000839299988001585,
+     "Stage 3 (1e6 swaps)": 101.74863010001718,
+     "Stage 4a (1e6 swaps)": 91.18424360000063,
+     "output basis and constant": 0.005490700015798211
+    },
+    "total_per_key": [
+     180.20845460001146,
+     172.56990349999978,
+     177.38487360000727,
+     176.12272129999474,
+     190.29624049999984
+    ],
+    "total_mean": 179.3164387000026,
+    "per_swap_microseconds": 89.65607605999976
+   }
+  },
+  "peak_working_set_mib_process": 119.046875,
+  "annealing_state_bytes": {
+   "Walsh matrix (int32, 256x256)": 262144,
+   "DDT (int64, 256x256)": 524288,
+   "sign table (int32, 256x256)": 262144,
+   "S-box, best S-box, counters": 12288
+  },
+  "annealing_state_total_kib": 1036.0
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "n": 30,
+ "nl_vectorial": {
+  "min": 112,
+  "max": 112,
+  "mean": 112.0
+ },
+ "nl_coord_avg": {
+  "min": 112.0,
+  "max": 112.0,
+  "mean": 112.0
+ },
+ "du": {
+  "min": 4,
+  "max": 4,
+  "mean": 4.0
+ },
+ "bu": {
+  "min": 6,
+  "max": 6,
+  "mean": 6.0
+ },
+ "quadratic_equations": {
+  "min": 39,
+  "max": 39,
+  "mean": 39.0
+ },
+ "component_ai_min": {
+  "min": 4,
+  "max": 4,
+  "mean": 4.0
+ },
+ "degree": {
+  "min": 7,
+  "max": 7,
+  "mean": 7.0
+ },
+ "fixed_points": {
+  "min": 0,
+  "max": 2,
+  "mean": 0.6333333333333333
+ },
+ "distinct": 30
+}
