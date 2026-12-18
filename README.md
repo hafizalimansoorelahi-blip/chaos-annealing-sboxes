@@ -9,6 +9,11 @@ and two simulated-annealing stages whose swap positions and acceptance decisions
 the differential uniformity to 8 and raise the nonlinearity. Only correctly rounded IEEE 754 operations are used, so a
 key gives the same S-box on every conforming platform.
 
+## Archive and DOI
+
+Version 1.0.0, the version used for every result in the article, is archived on Zenodo:
+https://doi.org/10.5281/zenodo.25397106. All versions: https://doi.org/10.5281/zenodo.25397105.
+
 ## Contents
 
 | Path | What it is |

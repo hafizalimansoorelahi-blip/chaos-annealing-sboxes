@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite the article."
 title: "Dynamic S-boxes from a 12D hyperchaotic lattice and chaos-driven annealing: code and data"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25397105
 repository-code: "https://github.com/hafizalimansoorelahi-blip/chaos-annealing-sboxes"
 license: MIT
 authors:
