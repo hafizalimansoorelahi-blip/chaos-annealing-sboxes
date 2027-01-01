@@ -22,7 +22,9 @@ operations are used, so a key gives the same S-box on every conforming platform.
 | `rsi/baseline_phi.py`, `rsi/baseline_phi.json` | baseline from 4-bit permutations |
 
 Protocols and code were hashed before the runs (`FROZEN*.sha256`, `rsi/confirm_PREREG.sha256`); they were not deposited
-in a public registry. The code was written with the help of an AI assistant (Claude, Anthropic), as the article states.
+in a public registry. Three files listed in `rsi/confirm_PREREG.sha256` (`experiments/v2/paired_v2.py`, `sbox12d/gen.py`,
+`sbox12d/core.py`) have other hashes here, because their comments and docstrings were edited for publication; their code
+is the same. The code was written with the help of an AI assistant (Claude, Anthropic), as the article states.
 
 Run from the repository root, for example `python experiments/lattice_design/study.py A` or
 `python experiments/lattice_design/independent_check.py` (about two minutes on 8 cores).
