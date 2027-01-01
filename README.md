@@ -33,6 +33,7 @@ Run from the repository root, for example `python experiments/lattice_design/stu
 
 ## Archive and DOI
 
+Version 1.1.0, the version of the article, is archived on Zenodo: https://doi.org/10.5281/zenodo.25870914.
 Version 1.0.0 is archived on Zenodo:
 https://doi.org/10.5281/zenodo.25397106. All versions: https://doi.org/10.5281/zenodo.25397105.
 
