@@ -1,0 +1,21 @@
+akyol2025_biomimetics              NLv   92  avg coord  109.75  NL_B  109.75
+alshammari2026_sensors             NLv   94  avg coord  104.75  NL_B  108.25
+aslam2022_peerj                    NLv   92  avg coord  105.75  NL_B  108.00
+freyre2020_symmetry                NLv  104  avg coord  105.75  NL_B  108.25
+hua2021_nonlineardyn               NLv   92  avg coord  105.25  NL_B  108.00
+javeed2020_mtap                    NLv   90  avg coord  107.50  NL_B  108.25
+jiang2021_symmetry                 NLv   94  avg coord  106.75  NL_B  108.00
+lambic2017_nonlineardyn            NLv   94  avg coord  106.75  NL_B  108.00
+liu2018_applsci                    NLv   96  avg coord  104.50  NL_B  108.25
+liu2025_jips                       NLv   94  avg coord  105.75  NL_B  108.25
+ozpolat2025_entropy                NLv   92  avg coord  105.50  NL_B  108.50
+said2026_scirep_s1                 NLv   92  avg coord  105.50  NL_B  109.00
+said2026_scirep_s2                 NLv   92  avg coord  105.50  NL_B  109.00
+saleem2026_scirep                  NLv   96  avg coord  111.75  NL_B  111.75
+zhang2024_mathematics              NLv   90  avg coord  103.75  NL_B  108.25
+zhou2023_nonlineardyn              NLv   94  avg coord  105.25  NL_B  108.25
+4-bit construction                 n=300 NL_B mean 110.32 range 110.00-111.50
+random permutations                n=300 NL_B mean 108.21 range 107.75-109.25
+invariance failures in 60 affine and 60 EA transforms: 0 ; mean change of avg coordinate NL 1.296
+min over diagonal of max f - min f: (0.5269135650192642, np.float64(0.4296875))
+m_k(d=12) singular eps: [0.5234, 0.75, 1.0, 1.3228, 3.0]

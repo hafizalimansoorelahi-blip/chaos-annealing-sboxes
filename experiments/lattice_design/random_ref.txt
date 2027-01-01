@@ -1,0 +1,9 @@
+NL_B mean 108.205 min 107.50 max 109.25  quantiles 0.5%/2.5%/50%/97.5%/99.5% [107.75 108.   108.25 108.75 109.  ]
+avg coord mean 103.518 min 98.50 max 106.75  quantiles 0.5%/2.5%/50%/97.5%/99.5% [100.75 101.5  103.5  105.5  106.  ]
+NLv mean 92.672 min 78.00 max 98.00  quantiles 0.5%/2.5%/50%/97.5%/99.5% [86. 88. 92. 96. 96.]
+share of random permutations with NL_B >= 108.0 0.9949
+share of random permutations with NL_B >= 108.25 0.5614
+share of random permutations with NL_B >= 108.5 0.2016
+share of random permutations with NL_B >= 109.0 0.0101
+share of random permutations with NL_B >= 109.75 0.0
+share of random permutations with NL_B >= 111.75 0.0

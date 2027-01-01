@@ -1,0 +1,3 @@
+T1 largest eigenvalue error 1.7763568394002505e-15 | max ||M^-1||(1-2e) = 1.0 (must be <= 1) | C1 bound 2/3 holds: True
+T2 smallest ratio osc(Mv)/((1-2e)osc(v)) = 1.0 (must be >= 1)
+T3 greedy = brute force over all bases: 120 of 120 S-boxes; maximum above the standard basis in 59

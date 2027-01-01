@@ -1,0 +1,27 @@
+1. Lemma 1: largest difference between the closed form and numerical eigenvalues, d = 4..24
+   1.2e-15
+2. Theorem 1: smallest spread of the twelve maps on the synchronous line, 200 000 points
+   0.5269
+3. Basis nonlinearity of the published S-boxes: file, NL(S), average of the coordinates, NL_B
+   akyol2025_biomimetics          92   109.75   109.75
+   alshammari2026_sensors         94   104.75   108.25
+   aslam2022_peerj                92   105.75   108.00
+   freyre2020_symmetry           104   105.75   108.25
+   hua2021_nonlineardyn           92   105.25   108.00
+   javeed2020_mtap                90   107.50   108.25
+   jiang2021_symmetry             94   106.75   108.00
+   lambic2017_nonlineardyn        94   106.75   108.00
+   liu2018_applsci                96   104.50   108.25
+   liu2025_jips                   94   105.75   108.25
+   ozpolat2025_entropy            92   105.50   108.50
+   said2026_scirep_s1             92   105.50   109.00
+   said2026_scirep_s2             92   105.50   109.00
+   saleem2026_scirep              96   111.75   111.75
+   zhang2024_mathematics          90   103.75   108.25
+   zhou2023_nonlineardyn          94   105.25   108.25
+4. Screening rule with separate code: the 200 validation lattices and the proposed one, 4 new keys, three coupling strengths, 10^6 steps (cycles only)
+   accepted 48, of which with a periodic orbit 0; rejected 152, of which with a periodic orbit 62
+   accepted here and in the article: 47 of 48; accepted only here: 1
+   lattices accepted in the article with a periodic orbit here: 0 of 48
+   proposed lattice: screening value 0.226, periodic orbits 0 of 12 runs
+Time: 124 s

@@ -1,17 +1,37 @@
-# Dynamic S-boxes from a 12D hyperchaotic lattice and chaos-driven annealing: code and data
+# A coupling-robust heterogeneous map lattice for key-dependent S-box generation: code and data
 
-Code and data for the article *Dynamic S-Boxes From a Coupling-Robust 12D Hyperchaotic Lattice and Chaos-Driven Annealing* (Elahi, Khan, Shoaib and
-Zahid).
+Code and data for the article *A Coupling-Robust Heterogeneous Map Lattice for Key-Dependent S-Box Generation* (Elahi,
+Khan, Shoaib and Zahid). Version 1.1.0 adds the lattice-design study, the screening rule, the basis nonlinearity, the
+confirmatory source test and the baseline from 4-bit permutations. The generator itself is unchanged from version 1.0.0.
 
-The generator turns a 512-bit key into an 8-bit S-box. SHAKE-256 expands the key into the initial state of a
-twelve-dimensional heterogeneous coupled map lattice; the ranking of 256 orbit samples gives the initial permutation,
-and two simulated-annealing stages whose swap positions and acceptance decisions are drawn from the same orbit lower
-the differential uniformity to 8 and raise the nonlinearity. Only correctly rounded IEEE 754 operations are used, so a
-key gives the same S-box on every conforming platform.
+The generator turns a 512-bit key into an 8-bit S-box. SHAKE-256 expands the key into the initial state of a lattice of
+twelve different maps; the ranking of 256 orbit samples gives the initial permutation, and two annealing stages driven by
+the same orbit lower the differential uniformity to 8 and raise the nonlinearity. Only correctly rounded IEEE 754
+operations are used, so a key gives the same S-box on every conforming platform.
+
+## New in version 1.1.0
+
+| Path | What it is |
+|---|---|
+| `experiments/lattice_design/PROTOCOL.md`, `study.py`, `analyse.py` | synchronization theory against simulation; weak keys against lattice size (230 lattices) |
+| `experiments/lattice_design/PROTOCOL_SCREEN.md`, `screen.py`, `screen_report.py` | the screening rule and its validation on 200 new lattices |
+| `experiments/lattice_design/screen_explore.py` | the exploratory analysis in which the threshold was chosen |
+| `experiments/lattice_design/nlb.py`, `invariant.py`, `random_ref.py` | basis nonlinearity of published, generated and random S-boxes |
+| `experiments/lattice_design/verify_theorems.py`, `independent_check.py` | checks with separate code |
+| `rsi/confirm_*`, `results/v2/confirm_sboxes.jsonl` | confirmatory source test: protocol, code, 1200 S-boxes |
+| `rsi/baseline_phi.py`, `rsi/baseline_phi.json` | baseline from 4-bit permutations |
+
+Protocols and code were hashed before the runs (`FROZEN*.sha256`, `rsi/confirm_PREREG.sha256`); they were not deposited
+in a public registry. The code was written with the help of an AI assistant (Claude, Anthropic), as the article states.
+
+Run from the repository root, for example `python experiments/lattice_design/study.py A` or
+`python experiments/lattice_design/independent_check.py` (about two minutes on 8 cores).
+
+*Table, figure and appendix numbers below refer to the manuscript of version 1.0.0.*
 
 ## Archive and DOI
 
-Version 1.0.0, the version used for every result in the article, is archived on Zenodo:
+Version 1.0.0 is archived on Zenodo:
 https://doi.org/10.5281/zenodo.25397106. All versions: https://doi.org/10.5281/zenodo.25397105.
 
 ## Contents
@@ -22,7 +42,7 @@ https://doi.org/10.5281/zenodo.25397106. All versions: https://doi.org/10.5281/z
 | `sbox12d/pmath.py` | portable sine, Chebyshev polynomial and exponential (Appendix B of the article) |
 | `sbox12d/core.py` | constants, maps and tables shared with the first (library-function) implementation |
 | `sbox12d/metrics.py`, `sbox12d/pqc.py` | cryptographic criteria and the S-box-level tests T1–T6 |
-| `experiments/v2/` | every experiment of the article; `run_all.sh` and `run_after.sh` run them in order |
+| `experiments/v2/` | experiments of version 1.0.0; `run_all.sh` and `run_after.sh` run them in order |
 | `experiments/v2/weak_keys.py` | pre-registered generator-level test (key collisions and periodic streams; Table 4, Fig. 4c, Table 25) |
 | `experiments/ablation_coupling.py`, `experiments/lattice_maps.py` | coupling sweep of the Lyapunov spectra (Fig. 4a–b) |
 | `experiments/portability/` | independent pure-Python lattice, cross-platform comparison and accuracy tests |
